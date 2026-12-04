@@ -70,7 +70,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-const val CHAVE_API_TMDB = "dace1d1e9b6ab045e1f96b9ba4dd1dd6"
+const val CHAVE_API_TMDB = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
